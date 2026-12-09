@@ -1,6 +1,6 @@
 # QA
 
-关于 OpenDroidChat 定位的几个高频问题。
+关于 OpenDroidChat 定位的几个可能较常见的问题。
 
 ---
 
@@ -34,4 +34,4 @@
 
 ---
 
-*第 ⑤ 条致敬 Fedora Rawhide 文档的经典问答。*
+> *第 ⑤ 条致敬 Fedora Rawhide 文档的经典问答。[Rawhide :: Fedora Docs](https://docs.fedoraproject.org/zh_CN/releases/rawhide/#_questions_and_answers)*
