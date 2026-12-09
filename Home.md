@@ -32,6 +32,8 @@ OpenDroidChat 是一个 Android 上的大语言模型（LLM）API 聊天客户�
 - [常见问题](常见问题)
 - [隐私与安全](隐私与安全)
 
+> 朗读功能依赖系统 TTS 引擎：**不保证兼容厂商内置语音引擎**，无法使用时请安装 Google 的「Speech Recognition & Synthesis」（`com.google.android.tts`）。详见 [朗读（TTS）](朗读)。
+
 ## 这个 App 是什么 / 不是什么
 
 **是**：一个纯粹的客户端。它把你说的话、你选的附件发给你配置的 API，把回来的内容渲染出来；历史与配置都只存在本机。
