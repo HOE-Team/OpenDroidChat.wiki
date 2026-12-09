@@ -6,7 +6,7 @@ OpenDroidChat 是一个 Android 上的大语言模型（LLM）API 聊天客户�
 
 ## 快速开始（3 步）
 
-1. **安装**：从 [Releases](https://github.com/HOE-Team/OpenDroidChat/releases) 下载 APK 安装（Android 6.0 / API 23 及以上）。
+1. **安装**：从 [Releases](https://github.com/HOE-Team/OpenDroidChat/releases) 下载 APK 安装（操作系统需满足 Android 6.0 / API 23 及以上）。
 2. **配置模型**：抽屉 → **模型配置** → 右下角 **+** → 选择提供商、填 **API Key** 与**模型名称** → 保存。
 3. **开始聊天**：回到聊天页，直接在底部输入框提问。
 
@@ -29,7 +29,7 @@ OpenDroidChat 是一个 Android 上的大语言模型（LLM）API 聊天客户�
 - [危险区域](危险区域)
 
 ### 其他
-- [QA：定位与能力边界](QA)
+- [Q/A](QA)
 - [常见问题](常见问题)
 - [隐私与安全](隐私与安全)
 
